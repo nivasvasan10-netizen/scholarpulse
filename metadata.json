@@ -1,0 +1,6 @@
+{
+  "name": "ScholarPulse",
+  "description": "An automatic academic notes summarizer that transforms lengthy lecture notes into structured study guides, key terms, topic breakdowns, and interactive flashcards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
